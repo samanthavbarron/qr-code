@@ -1,3 +1,8 @@
+<!-- moved-to-tangled -->
+> [!IMPORTANT]
+> **This repository has moved to [tangled.org/samantha.wiki/qr-code](https://tangled.org/samantha.wiki/qr-code).**
+> This GitHub copy is archived and no longer updated.
+
 # QR Code Tattoo Generator
 
 [Related blog post](https://samantha.wiki/projects/qr-code-tattoo/)
